@@ -16,6 +16,9 @@ __pycache__/
 *.pyc
 *.pyo
 
+# Video output
+*.mp4
+
 # OS
 .DS_Store
 Thumbs.db
