@@ -1,6 +1,6 @@
 # LI-7815 Gas Exchange Analysis
 
-Python pipeline for processing raw LI-7815 cavity ring-down spectroscopy data files, computing CO₂ and H₂O flux metrics, and generating publication-ready figures and an Excel summary workbook.
+Python pipeline for processing raw LI-7815 cavity ring-down spectroscopy data files, computing CO₂ and H₂O flux metrics, and generating figures and an Excel summary workbook.
 
 ## Scripts
 
